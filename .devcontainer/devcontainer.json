@@ -1,0 +1,10 @@
+{
+  "name": "aiocomelit-viper",
+  "build": { "dockerfile": "Dockerfile" },
+  "postCreateCommand": "bash scripts/setup.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": ["charliermarsh.ruff", "ms-python.mypy-type-checker"]
+    }
+  }
+}
